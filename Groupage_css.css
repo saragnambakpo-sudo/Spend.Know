@@ -1,0 +1,360 @@
+/* --- RESET & BASICS --- */
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; /* Pour un défilement doux lors du clic sur le menu */
+}
+
+body {
+    background-color: #f0f0f0;
+    line-height: 1.6;
+}
+
+/* --- HEADER --- */
+.main-header {
+    background: #333;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .logo { 
+    color: white; 
+    font-weight: bold; 
+    font-size: 24px;
+ }
+.main-header .logo span { 
+    color: #7c51b4; 
+}
+.main-header nav a { 
+    color: white; 
+    text-decoration: none; 
+    margin-left: 20px; 
+    font-weight: 500; 
+}
+.main-header nav a:hover { 
+    color: #7c51b4;
+    font-size: larger;  
+    font-weight: bold; 
+}
+
+/* --- SECTION 1 (Landing) --- */
+.section1 { 
+    padding: 50px 0; 
+    display: flex; 
+    justify-content: center; }
+.section1 .contenain {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    background-color: #333; 
+    width: 95%; 
+    height: 80vh; 
+    border-radius: 20px;
+    overflow: hidden; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.section1 .gauche { 
+    flex: 1; 
+    padding: 60px; }
+.section1 h4 { 
+    text-transform: uppercase; 
+    color: #7c51b4; 
+    margin-bottom: 20px; 
+}
+.section1 .Start { 
+    color: #f1eded; 
+    font-size: 40px; 
+    font-weight: bold; 
+    margin-bottom: 20px; 
+}
+.section1 .are { 
+    color: #aaa; 
+    margin-bottom: 30px; 
+}
+.section1 button { 
+    padding: 12px 30px; 
+    border-radius: 25px; 
+    background-color: #7c51b4; 
+    border: none; 
+    color: #f1eded; 
+    cursor: pointer; transition: 0.5s; 
+}
+.section1 button:hover { 
+    background-color: #ded9e6; 
+    color: #333; 
+}
+.section1 .droite { 
+    flex: 1; 
+    height: 100%; 
+    padding: 40px; 
+    background-color: #e0dbdb; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+}
+.section1 .stat-card { 
+    background-color: #f1eded; 
+    padding: 30px; 
+    border-radius: 15px; 
+    width: 80%; 
+}
+.section1 .gem { 
+    width: 100%; 
+    border-radius: 5px; 
+}
+
+/* --- SECTION 2 (Pricing) --- */
+.section2 { 
+    padding: 80px 0; 
+    background: white; 
+    display: flex; 
+    justify-content: center; }
+.section2 .contenain2 { 
+    text-align: center; 
+    background-color: white;
+     height: 100%;
+     margin-top: 0%;
+     width: 70vw;
+     margin-left: -20px;
+     margin-bottom: 0;
+}
+.section2 .entete h3 { 
+    font-size: 40px; 
+    color: #333; 
+}
+.section2 .entete p { 
+    color: #8a75aa; 
+    font-weight: 540; 
+}
+.section2 .save-btn { 
+    background: #ccc; 
+    border: none; 
+    border-radius: 15px; 
+    padding: 5px 15px; 
+    font-size: 12px; 
+}
+
+.section2 .on_off { 
+    position: relative; 
+    display: inline-block; 
+    width: 60px; 
+    height: 25px; 
+    vertical-align: middle; 
+}
+.section2 .on_off input { 
+    opacity: 0; 
+    width: 0; 
+    height: 0; 
+}
+.section2 .round { 
+    position: absolute; 
+    cursor: pointer; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    bottom: 0; 
+    background-color: #7c51b4; 
+    border-radius: 34px;
+    transition: 8.4s; 
+}
+.section2 .round::before { 
+    position: absolute; 
+    content: ""; 
+    height: 18px; 
+    width: 18px; 
+    left: 4px; 
+    bottom: 4px; 
+    background-color: white; 
+    border-radius: 50%; 
+    transition: 0.4s; 
+}
+
+input {
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    display: inline-block;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    display: inline-block;
+    position: relative;
+    content: "\2713";
+}
+        input:checked {
+            background-color: #46e746;
+        }
+
+        input :checked::after{
+            font-size: 40px;
+            color: #666;
+            position: relative;
+            top: -2px;
+            left: 3px;
+        }
+.section2 input:checked + .round::before { 
+    transform: translateX(34px); 
+}
+
+/* --- SECTION 2 (Tarifs) - Fidèle à ton code original --- */
+.section2 img{
+    height: 20px;
+    width: 25px;
+    color: #7c51b4;
+}
+.section2 .trois_blocs {
+    display: flex;
+    text-align: left;
+    gap: 20px; /* Plus propre que les margin-left */
+    padding: 20px;
+    color: #4a3d5e;
+
+}
+
+.section2 .bloc1, .section2 .bloc2, .section2 .bloc3 {
+    background-color: #f7f9fd;
+    width: 35%;
+    border: 1px solid #f3f1f1;
+    border-radius: 10px;
+    padding: 25px;
+    margin-left: 15px;
+}
+
+.section2 .bloc1 {
+    margin-left: 5px;
+}
+
+.section2 .trois_blocs span {
+    font-size: 23px;
+    font-weight: 700;
+    color: #05010a;
+}
+
+.section2 .gras, .section2 .input {
+    font-weight: 600;
+}
+
+.section2 .Linput {
+    font-weight: 500;
+}
+
+.section2 .Linput input:checked {
+    background-color: #4a3d5e;
+}
+
+/* Ton badge "Popular" avec ton positionnement précis */
+.section2 .po {
+    height: 23px;
+    width: 65px;
+    border: 1px solid #05010a;
+    border-radius: 15px;
+    font-size: 10px;
+    font-weight: 560;
+    display: flex;
+    margin-left: 150px;
+    color: white;
+    background-color: #05010a;
+    margin-right: 50px;
+    margin-top: -23px; /* Ta logique de superposition */
+    padding-left: 10px;
+    padding-top: 5px;
+}
+
+.section2 .fin {
+    width: 100%;
+    height: 30px;
+    background-color: #7c51b4;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.fin:hover {
+    background-color: white;
+    color: #7c51b4;
+    border: 2px solid #7c51b4;
+}
+
+.section2 #tog {
+    width: 100px;
+    height: 25px;
+}
+
+/* --- SECTION 3 (Testimonials) --- */
+.section3 { 
+    padding: 80px 0; 
+    background-color: #0c1827; 
+    color: white; 
+}
+.section3 .entete { 
+    text-align: center; 
+    margin-bottom: 50px; 
+}
+.section3 .entete h3 { 
+    color: #7c51b4; 
+    text-transform: uppercase; 
+}
+.section3 .trois_blocs { 
+    display: flex; 
+    gap: 20px; 
+    padding: 0 5%; 
+}
+.section3 .bloc1, .section3 .bloc2, .section3 .bloc3 { 
+    background: #2d3544; 
+    padding: 25px; 
+    border-radius: 15px; 
+    flex: 1; 
+    transition: 0.3s; 
+}
+.section3 .bloc1:hover, .section3 .bloc2:hover, .section3 .bloc3:hover { 
+    transform: scale(1.05); 
+}
+.section3 .profile { 
+    display: flex; 
+    align-items: center; 
+    gap: 15px; 
+}
+.section3 .profile img { 
+    width: 50px; 
+    height: 50px; 
+    border-radius: 10px; 
+    object-fit: cover; 
+}
+.section3 hr { 
+    border: 0; 
+    height: 1px; 
+    background: #323b4d;
+     margin: 15px 0; 
+    }
+
+/* --- FOOTER --- */
+.main-footer { 
+    background: #333; 
+    color: #aaa; 
+    text-align: center; 
+    padding: 30px;
+ }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 850px) {
+    .section1 .contenain, .section2 .trois_blocs, .section3 .trois_blocs { 
+        flex-direction: column; 
+        height: auto; 
+        align-items: center; 
+    }
+    .section2 .bloc1, .section2 .bloc2, .section2 .bloc3 { 
+        width: 100%; 
+    }
+}
